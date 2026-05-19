@@ -1,0 +1,2 @@
+Run backend: dotnet run
+Run frontend: npm install && npm run dev
